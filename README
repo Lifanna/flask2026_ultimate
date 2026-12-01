@@ -1,0 +1,7 @@
+pip install Flask-Migrate
+
+flask --app app db init
+
+flask --app app db migrate -m "Add users table"
+
+flask --app app db upgrade

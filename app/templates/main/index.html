@@ -1,0 +1,239 @@
+{% extends "layout.html" %}
+
+{% block title %}3D Print Store{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="bg-light py-5">
+    <div class="container">
+        <div class="row align-items-center py-4">
+
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold">
+                    3D Printers for Your Ideas
+                </h1>
+
+                <p class="lead text-secondary mt-3">
+                    Discover modern 3D printers, filaments and accessories.
+                    Turn your ideas into real objects.
+                </p>
+
+                <a href="#products" class="btn btn-primary btn-lg mt-3">
+                    Browse Products
+                </a>
+            </div>
+
+            <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                <img
+                    src="https://images.unsplash.com/photo-1631556097152-c39479bbff7f?w=700"
+                    class="img-fluid rounded-4 shadow"
+                    alt="3D Printer"
+                >
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Categories -->
+<section class="py-5">
+    <div class="container">
+
+        <h2 class="fw-bold text-center mb-4">Categories</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100 text-center p-4">
+                    <div class="display-4 mb-3">🖨️</div>
+                    <h5>3D Printers</h5>
+                    <p class="text-secondary">
+                        FDM and resin 3D printers.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100 text-center p-4">
+                    <div class="display-4 mb-3">🧵</div>
+                    <h5>Filaments</h5>
+                    <p class="text-secondary">
+                        PLA, ABS, PETG and TPU materials.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100 text-center p-4">
+                    <div class="display-4 mb-3">⚙️</div>
+                    <h5>Accessories</h5>
+                    <p class="text-secondary">
+                        Nozzles, hotends and spare parts.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Products -->
+<section class="bg-light py-5" id="products">
+    <div class="container">
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold mb-0">Popular Products</h2>
+            <a href="#" class="text-decoration-none">View all →</a>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Product 1 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1631556097152-c39479bbff7f?w=500"
+                        class="card-img-top p-3"
+                        alt="Creality Ender 3"
+                        style="height: 200px; object-fit: contain;"
+                    >
+
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">Popular</span>
+                        <h5 class="card-title">Creality Ender 3 V3</h5>
+                        <p class="card-text text-secondary">
+                            Reliable FDM 3D printer for beginners.
+                        </p>
+                        <h5 class="fw-bold">$249</h5>
+                        <button class="btn btn-outline-primary w-100 mt-2">
+                            View Details
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=500"
+                        class="card-img-top p-3"
+                        alt="Bambu Lab"
+                        style="height: 200px; object-fit: contain;"
+                    >
+
+                    <div class="card-body">
+                        <span class="badge bg-primary mb-2">New</span>
+                        <h5 class="card-title">Bambu Lab A1</h5>
+                        <p class="card-text text-secondary">
+                            High-speed printing with automatic calibration.
+                        </p>
+                        <h5 class="fw-bold">$399</h5>
+                        <button class="btn btn-outline-primary w-100 mt-2">
+                            View Details
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=500"
+                        class="card-img-top p-3"
+                        alt="Anycubic Photon"
+                        style="height: 200px; object-fit: contain;"
+                    >
+
+                    <div class="card-body">
+                        <span class="badge bg-warning text-dark mb-2">Sale</span>
+                        <h5 class="card-title">Anycubic Photon Mono</h5>
+                        <p class="card-text text-secondary">
+                            High-detail resin printing technology.
+                        </p>
+                        <h5 class="fw-bold">$299</h5>
+                        <button class="btn btn-outline-primary w-100 mt-2">
+                            View Details
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1631556097152-c39479bbff7f?w=500"
+                        class="card-img-top p-3"
+                        alt="Prusa MK4"
+                        style="height: 200px; object-fit: contain;"
+                    >
+
+                    <div class="card-body">
+                        <span class="badge bg-secondary mb-2">Professional</span>
+                        <h5 class="card-title">Original Prusa MK4</h5>
+                        <p class="card-text text-secondary">
+                            Precision and reliability for professionals.
+                        </p>
+                        <h5 class="fw-bold">$799</h5>
+                        <button class="btn btn-outline-primary w-100 mt-2">
+                            View Details
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Advantages -->
+<section class="py-5">
+    <div class="container">
+
+        <h2 class="fw-bold text-center mb-5">Why Choose Us?</h2>
+
+        <div class="row text-center g-4">
+
+            <div class="col-md-4">
+                <h3 class="text-primary">🚚</h3>
+                <h5>Fast Delivery</h5>
+                <p class="text-secondary">
+                    Fast and reliable delivery of your orders.
+                </p>
+            </div>
+
+            <div class="col-md-4">
+                <h3 class="text-primary">🛠️</h3>
+                <h5>Technical Support</h5>
+                <p class="text-secondary">
+                    Professional assistance with your equipment.
+                </p>
+            </div>
+
+            <div class="col-md-4">
+                <h3 class="text-primary">⭐</h3>
+                <h5>Quality Products</h5>
+                <p class="text-secondary">
+                    Carefully selected 3D printing equipment.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

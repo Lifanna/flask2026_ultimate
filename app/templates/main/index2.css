@@ -1,0 +1,26 @@
+@media screen 1024px > {
+
+    font-size:16px;
+    div.row {
+        width:
+    }
+}
+
+$("#button").click(function() {
+    $.get({
+        url: "https://localhost:5000/users",
+        success: function(response) {
+            $("div.row").append(`
+            
+                <div class="">
+                    юзер первый ${response.users.id}
+                    юзер первый ${response.users.name}
+                    юзер первый ${response.users.surname}
+                </div>
+            `)
+        },
+        error: () => {
+            console.log("произошла ошибочка")
+        }
+    })
+})
